@@ -1,0 +1,355 @@
+/* ==========================================================================
+   Abdhul Aasif A — Professional Animation Enhancements
+   Computer / Automation Testing Themed — Subtle & Purposeful
+   2026 Automation Test Engineer Portfolio
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   A. Hero — Floating Automation Terminal
+   -------------------------------------------------------------------------- */
+.hero-floating-terminal {
+  position: absolute;
+  bottom: 2.5rem;
+  right: 2rem;
+  width: clamp(220px, 22vw, 290px);
+  background: rgba(8, 12, 25, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45), 0 0 20px rgba(56, 189, 248, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  pointer-events: none;
+  opacity: 0;
+  animation: ft-fadein 1.2s ease 1.5s forwards;
+  z-index: 2;
+}
+
+@keyframes ft-fadein {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.hero-floating-terminal .ft-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 12px;
+  background: rgba(15, 22, 40, 0.95);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.hero-floating-terminal .ft-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.hero-floating-terminal .ft-dot.r { background: #ef4444; }
+.hero-floating-terminal .ft-dot.y { background: #f59e0b; }
+.hero-floating-terminal .ft-dot.g { background: #10b981; }
+
+.hero-floating-terminal .ft-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: rgba(148, 163, 184, 0.7);
+  margin-left: 4px;
+  letter-spacing: 0.05em;
+}
+
+.hero-floating-terminal .ft-body {
+  padding: 10px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  line-height: 1.65;
+  color: #a7f3d0;
+}
+
+.hero-floating-terminal .ft-line {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  min-height: 1.2em;
+  opacity: 0;
+}
+
+.hero-floating-terminal .ft-line.ft-prompt { color: #38bdf8; }
+.hero-floating-terminal .ft-line.ft-pass   { color: #34d399; }
+.hero-floating-terminal .ft-line.ft-info   { color: #818cf8; }
+
+/* Staggered type-reveal animation */
+.hero-floating-terminal .ft-line:nth-child(1)  { animation: ft-line-in 0.4s ease 2.0s forwards; }
+.hero-floating-terminal .ft-line:nth-child(2)  { animation: ft-line-in 0.4s ease 2.5s forwards; }
+.hero-floating-terminal .ft-line:nth-child(3)  { animation: ft-line-in 0.4s ease 3.0s forwards; }
+.hero-floating-terminal .ft-line:nth-child(4)  { animation: ft-line-in 0.4s ease 3.5s forwards; }
+.hero-floating-terminal .ft-line:nth-child(5)  { animation: ft-line-in 0.4s ease 4.0s forwards; }
+.hero-floating-terminal .ft-line:nth-child(6)  { animation: ft-line-in 0.4s ease 4.5s forwards; }
+
+@keyframes ft-line-in {
+  from { opacity: 0; transform: translateX(-4px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+/* Blinking cursor on last active line */
+.ft-cursor {
+  display: inline-block;
+  width: 6px;
+  height: 0.85em;
+  background: #38bdf8;
+  border-radius: 1px;
+  vertical-align: middle;
+  animation: ft-blink 1s step-end infinite;
+  margin-left: 2px;
+}
+
+@keyframes ft-blink {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0; }
+}
+
+/* Loop the terminal: fade out and fade back in with reset */
+.hero-floating-terminal {
+  animation: ft-fadein 1.2s ease 1.5s forwards, ft-loop-glow 8s ease-in-out 3s infinite;
+}
+
+@keyframes ft-loop-glow {
+  0%, 100% { box-shadow: 0 8px 32px rgba(0,0,0,0.45), 0 0 20px rgba(56, 189, 248, 0.08); }
+  50%       { box-shadow: 0 8px 32px rgba(0,0,0,0.55), 0 0 28px rgba(56, 189, 248, 0.18); }
+}
+
+/* --------------------------------------------------------------------------
+   B. Hero — Floating Code Snippets Overlay
+   -------------------------------------------------------------------------- */
+.hero-code-floaters {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-code-floaters .code-float {
+  position: absolute;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: rgba(56, 189, 248, 0.15);
+  white-space: nowrap;
+  animation: code-drift linear infinite;
+  user-select: none;
+}
+
+/* Position & timing for each floating snippet */
+.code-float:nth-child(1)  { top: 12%; left: 5%;  animation-duration: 22s; animation-delay: 0s;    opacity: 0.12; }
+.code-float:nth-child(2)  { top: 30%; left: 2%;  animation-duration: 28s; animation-delay: 3s;    opacity: 0.10; }
+.code-float:nth-child(3)  { top: 55%; left: 8%;  animation-duration: 25s; animation-delay: 6s;    opacity: 0.08; }
+.code-float:nth-child(4)  { top: 70%; left: 3%;  animation-duration: 32s; animation-delay: 1s;    opacity: 0.09; }
+.code-float:nth-child(5)  { top: 20%; right: 5%; animation-duration: 26s; animation-delay: 4s;    opacity: 0.09; }
+.code-float:nth-child(6)  { top: 45%; right: 3%; animation-duration: 30s; animation-delay: 8s;    opacity: 0.07; }
+.code-float:nth-child(7)  { top: 80%; right: 6%; animation-duration: 24s; animation-delay: 2s;    opacity: 0.10; }
+
+@keyframes code-drift {
+  0%   { transform: translateY(0px) translateX(0px); opacity: inherit; }
+  25%  { transform: translateY(-10px) translateX(5px); }
+  50%  { transform: translateY(-4px) translateX(-4px); }
+  75%  { transform: translateY(-14px) translateX(6px); }
+  100% { transform: translateY(0px) translateX(0px); }
+}
+
+/* --------------------------------------------------------------------------
+   C. Project Cards — Enhanced hover lift + glow
+   -------------------------------------------------------------------------- */
+.project-card {
+  transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.32s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.6), 0 0 22px rgba(56, 189, 248, 0.12) !important;
+  border-color: rgba(56, 189, 248, 0.35) !important;
+}
+
+/* --------------------------------------------------------------------------
+   D. Certification Cards — Enhanced hover lift + glow
+   -------------------------------------------------------------------------- */
+.certification-card,
+.cert-card-modern {
+  transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.32s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.certification-card:hover,
+.cert-card-modern:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.5), 0 0 18px rgba(129, 140, 248, 0.12) !important;
+  border-color: rgba(129, 140, 248, 0.35) !important;
+}
+
+/* --------------------------------------------------------------------------
+   E. Button — Refined hover lifts
+   -------------------------------------------------------------------------- */
+.btn-primary {
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              filter 0.22s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(56, 189, 248, 0.45) !important;
+  filter: brightness(1.08);
+}
+
+.btn-outline {
+  transition: transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.22s cubic-bezier(0.4, 0, 0.2, 1),
+              background 0.22s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-outline:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-cyan) !important;
+  background: rgba(56, 189, 248, 0.1) !important;
+}
+
+/* View Certificate button pulse on hover */
+.btn[data-cert-id]:hover,
+a.btn-sm:hover {
+  box-shadow: 0 0 14px rgba(56, 189, 248, 0.3);
+}
+
+/* --------------------------------------------------------------------------
+   F. Skill Category Card — Subtle glow on hover
+   -------------------------------------------------------------------------- */
+.skill-category-card {
+  transition: transform 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+              border-color 0.32s cubic-bezier(0.4, 0, 0.2, 1),
+              box-shadow 0.32s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.skill-category-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(56, 189, 248, 0.3) !important;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5), 0 0 18px rgba(56, 189, 248, 0.1) !important;
+}
+
+/* --------------------------------------------------------------------------
+   G. Timeline dot — Gentle pulse
+   -------------------------------------------------------------------------- */
+.timeline-dot {
+  animation: dot-pulse 3s ease-in-out infinite;
+}
+
+@keyframes dot-pulse {
+  0%, 100% { box-shadow: 0 0 10px rgba(56, 189, 248, 0.6); }
+  50%       { box-shadow: 0 0 20px rgba(56, 189, 248, 1.0), 0 0 35px rgba(56, 189, 248, 0.4); }
+}
+
+/* --------------------------------------------------------------------------
+   H. Tech Chip — Subtle shimmer on hover
+   -------------------------------------------------------------------------- */
+.tech-chip {
+  transition: background 0.2s ease, border-color 0.2s ease,
+              color 0.2s ease, transform 0.2s ease !important;
+}
+
+.tech-chip:hover {
+  background: rgba(56, 189, 248, 0.12) !important;
+  border-color: rgba(56, 189, 248, 0.35) !important;
+  color: #38bdf8 !important;
+  transform: translateY(-2px);
+}
+
+/* --------------------------------------------------------------------------
+   I. Section Tag — Subtle glow animation
+   -------------------------------------------------------------------------- */
+.section-tag {
+  animation: tag-glow 4s ease-in-out infinite;
+}
+
+@keyframes tag-glow {
+  0%, 100% { box-shadow: none; }
+  50%       { box-shadow: 0 0 12px rgba(56, 189, 248, 0.25); }
+}
+
+/* --------------------------------------------------------------------------
+   J. Profile Frame — Rotating gradient border
+   -------------------------------------------------------------------------- */
+.profile-frame {
+  animation: profile-orbit 10s linear infinite;
+}
+
+@keyframes profile-orbit {
+  0%   { background: linear-gradient(135deg, rgba(56,189,248,0.6), rgba(129,140,248,0.3), rgba(192,132,252,0.6)); }
+  33%  { background: linear-gradient(225deg, rgba(56,189,248,0.5), rgba(129,140,248,0.5), rgba(192,132,252,0.5)); }
+  66%  { background: linear-gradient(315deg, rgba(192,132,252,0.6), rgba(56,189,248,0.4), rgba(129,140,248,0.5)); }
+  100% { background: linear-gradient(135deg, rgba(56,189,248,0.6), rgba(129,140,248,0.3), rgba(192,132,252,0.6)); }
+}
+
+/* --------------------------------------------------------------------------
+   K. Scroll-to-top & footer links — Smooth hover
+   -------------------------------------------------------------------------- */
+.back-to-top {
+  transition: background 0.22s ease, color 0.22s ease,
+              transform 0.22s ease, border-color 0.22s ease !important;
+}
+
+.back-to-top:hover {
+  transform: translateY(-3px);
+}
+
+/* --------------------------------------------------------------------------
+   L. Reduced Motion — Disable intensive animations
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .hero-floating-terminal,
+  .hero-code-floaters .code-float,
+  .profile-frame,
+  .status-dot,
+  .timeline-dot,
+  .section-tag {
+    animation: none !important;
+  }
+
+  .hero-floating-terminal {
+    opacity: 1 !important;
+  }
+
+  .hero-floating-terminal .ft-line {
+    opacity: 1 !important;
+    animation: none !important;
+  }
+
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+  }
+
+  .skill-badge:hover,
+  .project-card:hover,
+  .certification-card:hover,
+  .cert-card-modern:hover,
+  .btn:hover,
+  .social-icon-btn:hover {
+    transform: none !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   M. Mobile — Reduce floating animation load
+   -------------------------------------------------------------------------- */
+@media (max-width: 768px) {
+  .hero-floating-terminal {
+    display: none;
+  }
+
+  .hero-code-floaters .code-float {
+    display: none;
+  }
+
+  .profile-frame {
+    animation: none;
+  }
+}

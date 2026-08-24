@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+  <!-- SEO & OpenGraph Meta Tags -->
+  <title>Abdhul Aasif A | Aspiring Automation Test Engineer</title>
+  <meta name="description" content="Portfolio of Abdhul Aasif A – Aspiring Automation Test Engineer skilled in Java, Selenium, Manual Testing, SQL, Spring Boot, and software quality assurance." />
+  <meta name="keywords" content="Abdhul Aasif A, Automation Test Engineer, Software Testing Engineer, QA Engineer, Java, Selenium WebDriver, Manual Testing, SQL, Spring Boot, PrepAI, Portfolio" />
+  <meta name="author" content="Abdhul Aasif A" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Abdhul Aasif A | Aspiring Automation Test Engineer" />
+  <meta property="og:description" content="Explore the portfolio of Abdhul Aasif A featuring software testing expertise, Java development, Selenium automation, and AI-powered projects." />
+  <meta property="og:image" content="assets/profile.jpg" />
+  <meta property="og:url" content="https://abdhulaasif.github.io" />
+
+  <!-- Google Fonts: Inter (primary) + JetBrains Mono (code elements) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- Live Computer & Technology Background Canvas -->
+  <canvas id="techCanvas"></canvas>
+  <div class="tech-grid-overlay"></div>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION BAR
+       ========================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="text-gradient">Abdhul Aasif</span>
+        <span class="logo-badge">QA / Dev</span>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================
+         HERO SECTION
+         ========================================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <!-- Hero Left Column -->
+        <div class="hero-content reveal">
+          <div class="hero-greeting">
+            <span>Hi, I'm</span> 👋
+          </div>
+          <h1 class="hero-name">Abdhul Aasif A</h1>
+          <h2 class="hero-title text-gradient">Aspiring Automation Test Engineer</h2>
+          
+          <div class="hero-subtitle-badge">
+            <span class="tech-chip">Java</span>
+            <span class="tech-chip">Selenium</span>
+            <span class="tech-chip">Manual Testing</span>
+            <span class="tech-chip">SQL</span>
+            <span class="tech-chip">Spring Boot</span>
+          </div>
+
+          <p class="hero-description">
+            Passionate about software testing, automation, Java development, and building reliable software solutions. I enjoy solving problems, learning new technologies, and continuously improving my technical skills.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z"/></svg>
+              View Projects
+            </a>
+            <a href="assets/Abdhul_Aasif_Resume.pdf" class="btn btn-outline" download="Abdhul_Aasif_Resume.pdf" target="_blank" rel="noopener">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+              Download Resume
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              Contact Me
+            </a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="hero-socials-label">Connect:</span>
+            <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub Profile" aria-label="GitHub">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/abdhulaasif" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn Profile" aria-label="LinkedIn">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.74a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/></svg>
+            </a>
+            <a href="https://leetcode.com/u/AbdhulAasifA/" target="_blank" rel="noopener" class="social-icon-btn" title="LeetCode Profile" aria-label="LeetCode">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 6.2a1.374 1.374 0 0 0-.416.977v.01c0 .355.138.705.416.976l5.352 5.761c.25.269.588.418.96.418.373 0 .71-.15.96-.418l5.353-5.76a1.374 1.374 0 0 0 .416-.977v-.01a1.374 1.374 0 0 0-.416-.977L14.444.438A1.374 1.374 0 0 0 13.483 0zm.01 2.378l4.137 4.453-4.137 4.453-4.137-4.453 4.137-4.453zM4.17 10.741a1.374 1.374 0 0 0-.961.438L.438 14.152a1.374 1.374 0 0 0-.438.961c0 .355.15.71.438.977l2.77 2.973a1.374 1.374 0 0 0 .962.438c.373 0 .711-.15.961-.438l2.771-2.973a1.374 1.374 0 0 0 .438-.977 1.374 1.374 0 0 0-.438-.961l-2.77-2.973a1.374 1.374 0 0 0-.962-.438z"/></svg>
+            </a>
+            <a href="mailto:abdhullasif4492@gmail.com" class="social-icon-btn" title="Send Email" aria-label="Email">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Right Column (Profile Photo & Automation Terminal) -->
+        <div class="hero-image-wrapper reveal">
+          <div class="profile-frame">
+            <div class="profile-img-container">
+              <img src="assets/profile.jpg" alt="Abdhul Aasif A - Profile Photo" class="profile-img profile-image" />
+            </div>
+            <div class="hero-status-badge">
+              <span class="status-dot"></span>
+              <span>Available for Hire</span>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+
+      <!-- Floating Code Snippets Overlay -->
+      <div class="hero-code-floaters" aria-hidden="true">
+        <span class="code-float">@Test</span>
+        <span class="code-float">WebDriver.findElement()</span>
+        <span class="code-float">assertEquals(expected, actual)</span>
+        <span class="code-float">automation.run()</span>
+        <span class="code-float">assertTrue(isLoaded)</span>
+        <span class="code-float">Selenium.start()</span>
+        <span class="code-float">SELECT * FROM users;</span>
+      </div>
+
+    </section>
+
+    <!-- ==========================================
+         ABOUT ME SECTION
+         ========================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Overview</span>
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Dedicated IT professional focusing on Software Quality Assurance and Java Automation</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card about-card reveal">
+            <p class="about-text">
+              I am an aspiring IT professional with strong skills in <strong>Java development</strong> and <strong>Software Testing</strong>. I am passionate about coding, problem-solving, testing software quality, and learning new technologies.
+            </p>
+            <p class="about-text">
+              I have knowledge of Manual Testing, Automation Testing using <strong>Selenium with Java</strong>, SQL, Core Java, SDLC, STLC, functional testing, regression testing, smoke testing, sanity testing, test case design, and defect reporting.
+            </p>
+            <p class="about-text">
+              I am looking for an opportunity where I can contribute my technical skills, grow professionally, and work in a collaborative technology environment.
+            </p>
+          </div>
+
+          <div class="about-stats reveal">
+            <div class="about-highlights">
+              <div class="highlight-box">
+                <div class="highlight-number">8.13</div>
+                <div class="highlight-label">BE CGPA (till VIII Sem)</div>
+              </div>
+              <div class="highlight-box">
+                <div class="highlight-number">5+</div>
+                <div class="highlight-label">Core Projects</div>
+              </div>
+              <div class="highlight-box">
+                <div class="highlight-number">2</div>
+                <div class="highlight-label">Internships Completed</div>
+              </div>
+              <div class="highlight-box">
+                <div class="highlight-number">100%</div>
+                <div class="highlight-label">QA Commitment</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         TECHNICAL SKILLS SECTION
+         ========================================== -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-subtitle">Comprehensive set of testing methodologies, automation tools, and programming capabilities</p>
+        </div>
+
+        <div class="skills-grid">
+          <!-- Card 1: Testing Skills -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🧪</div>
+              <h3 class="category-title">Testing Skills</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-badge featured">Manual Testing</span>
+              <span class="skill-badge">SDLC</span>
+              <span class="skill-badge">STLC</span>
+              <span class="skill-badge">Test Case Design</span>
+              <span class="skill-badge">Defect / Bug Reporting</span>
+              <span class="skill-badge">Smoke Testing</span>
+              <span class="skill-badge">Sanity Testing</span>
+              <span class="skill-badge">Regression Testing</span>
+              <span class="skill-badge">Functional Testing</span>
+              <span class="skill-badge">Agile Model</span>
+            </div>
+          </div>
+
+          <!-- Card 2: Automation Testing -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🤖</div>
+              <h3 class="category-title">Automation Testing</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-badge featured">Selenium WebDriver</span>
+              <span class="skill-badge featured">Java</span>
+              <span class="skill-badge">Automation Testing</span>
+              <span class="skill-badge">Test Scripting</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Programming -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">💻</div>
+              <h3 class="category-title">Programming</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-badge featured">Core Java</span>
+              <span class="skill-badge">OOP</span>
+              <span class="skill-badge">Conditional Statements</span>
+              <span class="skill-badge">Loops</span>
+              <span class="skill-badge">Methods</span>
+              <span class="skill-badge">Method Overloading</span>
+              <span class="skill-badge">Constructors</span>
+              <span class="skill-badge">Inheritance</span>
+              <span class="skill-badge">Encapsulation</span>
+              <span class="skill-badge">Polymorphism</span>
+              <span class="skill-badge">Abstraction</span>
+              <span class="skill-badge">Exception Handling</span>
+              <span class="skill-badge">Collections</span>
+              <span class="skill-badge">Generics</span>
+              <span class="skill-badge">File Handling</span>
+              <span class="skill-badge">Strings</span>
+              <span class="skill-badge">StringBuilder</span>
+              <span class="skill-badge">StringBuffer</span>
+            </div>
+          </div>
+
+          <!-- Card 4: Database -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🗄️</div>
+              <h3 class="category-title">Database</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-badge featured">SQL</span>
+              <span class="skill-badge">Oracle Database</span>
+              <span class="skill-badge">Database Queries</span>
+            </div>
+          </div>
+
+          <!-- Card 5: Developer Tools -->
+          <div class="glass-card skill-category-card reveal">
+            <div class="category-header">
+              <div class="category-icon">🛠️</div>
+              <h3 class="category-title">Developer Tools</h3>
+            </div>
+            <div class="skill-badges-wrapper">
+              <span class="skill-badge featured">GitHub</span>
+              <span class="skill-badge">VS Code</span>
+              <span class="skill-badge">Visual Studio</span>
+              <span class="skill-badge">IntelliJ IDEA</span>
+              <span class="skill-badge">Eclipse</span>
+              <span class="skill-badge">EditPlus</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         FEATURED PROJECT SECTION (PrepAI)
+         ========================================== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Showcase</span>
+          <h2 class="section-title">Featured Project</h2>
+          <p class="section-subtitle">Flagship AI-powered platform for interview preparation & automated assessments</p>
+        </div>
+
+        <div class="glass-card featured-project-card reveal">
+          <div class="featured-project-media">
+            <img src="assets/prepai.png" alt="PrepAI – Smart Interview Booster System Mockup" />
+          </div>
+
+          <div class="featured-project-info">
+            <div class="featured-badge">
+              <span>★ Flagship Project</span>
+            </div>
+            <h3 class="featured-project-title">PrepAI – Smart Interview Booster System</h3>
+            
+            <div class="project-tech-stack">
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">Spring Boot</span>
+              <span class="tech-tag">MySQL</span>
+              <span class="tech-tag">HTML</span>
+              <span class="tech-tag">CSS</span>
+              <span class="tech-tag">JavaScript</span>
+              <span class="tech-tag">Gemini API</span>
+            </div>
+
+            <p class="featured-project-desc">
+              An AI-powered interview preparation platform designed to simulate technical interview experiences and help users improve their interview performance through real-time feedback and dynamic question generation.
+            </p>
+
+            <ul class="feature-list">
+              <li class="feature-item">Resume-based question generation</li>
+              <li class="feature-item">Personalized interview questions</li>
+              <li class="feature-item">AI-powered interview preparation</li>
+              <li class="feature-item">Live face-to-face mock interview</li>
+              <li class="feature-item">Camera & microphone integration</li>
+              <li class="feature-item">Voice-to-text processing</li>
+              <li class="feature-item">AI-generated feedback</li>
+              <li class="feature-item">Recommended professional answers</li>
+              <li class="feature-item">Coding assessment system</li>
+              <li class="feature-item">Real-time code execution</li>
+              <li class="feature-item">Test case validation</li>
+            </ul>
+
+            <div class="hero-cta" style="margin-bottom:0;">
+              <a href="#" class="btn btn-primary btn-sm" title="View PrepAI Live Demo (Placeholder)">
+                <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+                View Project
+              </a>
+              <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                GitHub Code
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- OTHER PROJECTS GRID -->
+        <h3 class="section-title reveal" style="font-size:1.75rem; margin-top:4rem; text-align:center;">Other Academic & Practical Projects</h3>
+        <div class="projects-grid">
+          
+          <!-- Project Card 1: Smart Blink Stick -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <img src="assets/smart-blink-stick.png" alt="Smart Blink Stick Project Screenshot" />
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Smart Blink Stick</h4>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Arduino</span>
+                <span class="tech-tag">Sound Sensor</span>
+                <span class="tech-tag">Low-Code Tools</span>
+              </div>
+              <p class="project-desc">
+                Designed and developed a Smart Blink Stick using an Arduino board and sound sensor, enabling sound-activated LED blinking for an assistive application.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2: Java Number Game -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <img src="assets/number-game.png" alt="Java Number Game Project Screenshot" />
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Java Number Game</h4>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Control Loops</span>
+                <span class="tech-tag">CLI</span>
+              </div>
+              <p class="project-desc">
+                Developed a Number Game program using loops, conditional statements, and user input for interactive gameplay.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3: Student Grade Calculator -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <img src="assets/grade-calculator.png" alt="Student Grade Calculator Screenshot" />
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">Student Grade Calculator</h4>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">Logic Evaluation</span>
+              </div>
+              <p class="project-desc">
+                Developed a Student Grade Calculator using user input and predefined scoring logic for automatic grade computation.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4: ATM Interface -->
+          <div class="glass-card project-card reveal">
+            <div class="project-img-wrapper">
+              <img src="assets/atm-interface.png" alt="ATM Interface Project Screenshot" />
+            </div>
+            <div class="project-body">
+              <h4 class="project-title">ATM Interface</h4>
+              <div class="project-tech-stack">
+                <span class="tech-tag">Java</span>
+                <span class="tech-tag">OOP</span>
+                <span class="tech-tag">Banking System</span>
+              </div>
+              <p class="project-desc">
+                Developed an ATM Interface with Balance, Deposit, and Withdrawal functionality using Object-Oriented Programming concepts.
+              </p>
+              <div class="project-footer">
+                <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+                  View Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         INTERNSHIP EXPERIENCE SECTION
+         ========================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Career Journey</span>
+          <h2 class="section-title">Internship Experience</h2>
+          <p class="section-subtitle">Practical industry exposure and hands-on software development training</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1: CodSoft -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="company-name">CodSoft</h3>
+                  <div class="role-title">Java Programming Intern</div>
+                </div>
+                <span class="timeline-date">June 2025 – July 2025</span>
+              </div>
+              <div class="timeline-body">
+                <p style="margin-bottom:0.75rem; color:var(--text-muted);">During the internship, worked on Java-based projects including:</p>
+                <ul>
+                  <li><strong>Number Game</strong>: Interactive guessing program leveraging control loops and user input.</li>
+                  <li><strong>Student Grade Calculator</strong>: Automated scoring application.</li>
+                  <li><strong>ATM Interface</strong>: Object-oriented banking system simulating financial transactions.</li>
+                  <li>Highlighted practical Java programming, loops, conditionals, user input processing, and OOP principles.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2: Viva Technology -->
+          <div class="timeline-item reveal">
+            <div class="timeline-dot"></div>
+            <div class="glass-card timeline-content">
+              <div class="timeline-header">
+                <div>
+                  <h3 class="company-name">Viva Technology</h3>
+                  <div class="role-title">Java Intern / Training</div>
+                </div>
+                <span class="timeline-date">June 2024</span>
+              </div>
+              <div class="timeline-body">
+                <ul>
+                  <li>Gained hands-on learning experience in Core Java fundamentals.</li>
+                  <li>Mastered Object-Oriented Programming (OOP) design patterns and concepts.</li>
+                  <li>Worked with modern Java development tools and IDE environments.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         EDUCATION SECTION
+         ========================================== -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Qualifications</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-subtitle">Academic foundation in Computer Science and Quality Assurance engineering</p>
+        </div>
+
+        <div class="glass-card edu-card-full reveal">
+          <div class="edu-card-content">
+            <div class="edu-icon">🎓</div>
+            <div>
+              <h3 class="edu-degree">B.E. Computer Science and Technology</h3>
+              <div class="edu-institution">SNS College of Engineering</div>
+              <div class="edu-meta">
+                <span>📅 2022 – 2026</span>
+                <span class="cgpa-badge">CGPA: 8.13 / 10 (till VIII Semester)</span>
+              </div>
+              <p style="color:var(--text-muted); font-size:0.95rem; line-height:1.7;">
+                Specialized coursework in Data Structures, Database Systems, Software Engineering, Object-Oriented Programming (Java), Software Testing Methodologies, and Automated Quality Assurance.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CERTIFICATIONS & ACHIEVEMENTS SECTION
+         ========================================== -->
+    <section class="section" id="certifications">
+      <div class="container certifications-container">
+        <div class="section-header reveal">
+          <span class="section-tag">Credentials</span>
+          <h2 class="section-title">Certifications & Achievements</h2>
+          <p class="section-subtitle">Professional certifications and technical achievements that support my skills and career development.</p>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="cert-filters reveal">
+          <button class="cert-filter-btn active" data-filter="all">All</button>
+          <button class="cert-filter-btn" data-filter="java">Java</button>
+          <button class="cert-filter-btn" data-filter="cloud">Cloud</button>
+          <button class="cert-filter-btn" data-filter="ai">AI / Technology</button>
+        </div>
+
+        <!-- Certifications Cards Grid -->
+        <div class="certifications-grid" id="certGrid">
+          <!-- Rendered dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         RESUME DOWNLOAD CTA BANNER
+         ========================================== -->
+    <section class="section" style="padding: 3rem 0;">
+      <div class="container">
+        <div class="glass-card resume-cta-card reveal">
+          <h2 class="resume-cta-title">Want to know more about me?</h2>
+          <p class="resume-cta-text">
+            Download my resume to explore my education, technical skills, projects, internship experience, and certifications in detail.
+          </p>
+          <a href="assets/Abdhul_Aasif_Resume.pdf" class="btn btn-primary" download="Abdhul_Aasif_Resume.pdf" target="_blank" rel="noopener">
+            <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+            Download Resume (PDF)
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT SECTION
+         ========================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">I'm open to opportunities in Software Testing, Automation Testing, QA, and Java development.</p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Left Column: Direct Contact Details -->
+          <div class="glass-card contact-info-card reveal">
+            <div>
+              <h3 style="font-size:1.5rem; margin-bottom:1.5rem;">Contact Information</h3>
+
+              <div class="contact-method">
+                <div class="contact-icon">📧</div>
+                <div>
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value">
+                    <a href="mailto:abdhulaasif449@gmail.com">abdhulaasif449@gmail.com</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-icon">📱</div>
+                <div>
+                  <div class="contact-label">Phone</div>
+                  <div class="contact-value">
+                    <a href="tel:+918248979776">+91-8248979776</a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <div class="contact-icon">📍</div>
+                <div>
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">Tamil Nadu, India</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+              <div class="contact-label" style="margin-bottom:0.75rem;">Social Profiles</div>
+              <div class="hero-socials" style="justify-content:flex-start;">
+                <a href="https://github.com/Prevdksgeje" target="_blank" rel="noopener" class="social-icon-btn" title="GitHub" aria-label="GitHub">
+                  <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.1-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+                </a>
+                <a href="#" target="_blank" rel="noopener" class="social-icon-btn" title="LinkedIn (Placeholder)" aria-label="LinkedIn">
+                  <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.25V10.9H6.46M7.86 6.74a1.62 1.62 0 1 0 0 3.24 1.62 1.62 0 0 0 0-3.24z"/></svg>
+                </a>
+                <a href="#" target="_blank" rel="noopener" class="social-icon-btn" title="LeetCode (Placeholder)" aria-label="LeetCode">
+                  <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.17 6.2a1.374 1.374 0 0 0-.416.977v.01c0 .355.138.705.416.976l5.352 5.761c.25.269.588.418.96.418.373 0 .71-.15.96-.418l5.353-5.76a1.374 1.374 0 0 0 .416-.977v-.01a1.374 1.374 0 0 0-.416-.977L14.444.438A1.374 1.374 0 0 0 13.483 0zm.01 2.378l4.137 4.453-4.137 4.453-4.137-4.453 4.137-4.453zM4.17 10.741a1.374 1.374 0 0 0-.961.438L.438 14.152a1.374 1.374 0 0 0-.438.961c0 .355.15.71.438.977l2.77 2.973a1.374 1.374 0 0 0 .962.438c.373 0 .711-.15.961-.438l2.771-2.973a1.374 1.374 0 0 0 .438-.977 1.374 1.374 0 0 0-.438-.961l-2.77-2.973a1.374 1.374 0 0 0-.962-.438z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Interactive Message Form -->
+          <div class="glass-card contact-form-card reveal">
+            <h3 style="font-size:1.5rem; margin-bottom:1.5rem;">Send a Message</h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="name" class="form-label">Your Name</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="e.g. Sarah Jenkins" required />
+              </div>
+
+              <div class="form-group">
+                <label for="email" class="form-label">Your Email</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="e.g. sarah@company.com" required />
+              </div>
+
+              <div class="form-group">
+                <label for="subject" class="form-label">Subject</label>
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="Job Opportunity / Project Inquiry" required />
+              </div>
+
+              <div class="form-group">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-control" placeholder="Write your message here..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;">
+                Send Message
+              </button>
+
+              <div id="formStatus" class="form-status-msg"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-copy">
+        © <span id="currentYear">2026</span> <strong>Abdhul Aasif A</strong>. All rights reserved. Designed for QA & Software Engineering Excellence.
+      </div>
+      
+      <button class="back-to-top" id="backToTop" title="Back to Top" aria-label="Back to Top">
+        ↑
+      </button>
+    </div>
+  </footer>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="cert-modal" id="certModal" aria-hidden="true" role="dialog" aria-label="Certificate Viewer">
+    <div class="cert-modal-overlay" id="certModalOverlay"></div>
+    <div class="cert-modal-container glass-card">
+      <button class="cert-modal-close" id="certModalClose" aria-label="Close modal">&times;</button>
+      <div class="cert-modal-content">
+        <div class="cert-modal-img-wrapper">
+          <img id="certModalImg" src="" alt="Certificate Preview" />
+        </div>
+        <div class="cert-modal-details">
+          <span class="cert-modal-tag" id="certModalTag">Category</span>
+          <h3 class="cert-modal-title" id="certModalTitle">Certificate Title</h3>
+          <div class="cert-modal-meta">
+            <p><strong>Issued by:</strong> <span id="certModalIssuer">Issuer</span></p>
+            <p><strong>Date:</strong> <span id="certModalDate">Date</span></p>
+            <p id="certModalVerifyWrapper" style="display:none;"><strong>Verification:</strong> <span id="certModalVerify">ID</span></p>
+          </div>
+          <p class="cert-modal-desc" id="certModalDesc">Description</p>
+          <div class="cert-modal-actions">
+            <a id="certModalViewFullBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 19H5V5h7V3H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-7h-2v7zM14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3h-7z"/></svg>
+              Open Full Image / Badge
+            </a>
+            <a id="certModalDownloadBtn" href="#" download class="btn btn-outline btn-sm">
+              <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z"/></svg>
+              Download File
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background Canvas & Application Scripts -->
+  <script src="js/background-tech.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
